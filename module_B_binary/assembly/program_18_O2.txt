@@ -1,0 +1,5 @@
+0000000000001170 <target>:
+    1170:	mov    %edi,%eax
+    1172:	neg    %eax
+    1174:	cmovs  %edi,%eax
+    1177:	ret

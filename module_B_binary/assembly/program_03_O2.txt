@@ -1,0 +1,31 @@
+00000000000011d0 <target>:
+    11d0:	lea    -0x1(%rsi),%eax
+    11d3:	mov    %rdi,%r8
+    11d6:	mov    %esi,%edx
+    11d8:	test   %eax,%eax
+    11da:	jle    1230 <target+0x60>
+    11dc:	cltq
+    11de:	shl    $0x2,%rax
+    11e2:	lea    -0x4(%r8,%rax,1),%rsi
+    11e7:	lea    (%rdi,%rax,1),%rdi
+    11eb:	lea    -0x2(%rdx),%eax
+    11ee:	shl    $0x2,%rax
+    11f2:	sub    %rax,%rsi
+    11f5:	nopl   (%rax)
+    11f8:	mov    %r8,%rax
+    11fb:	nopl   0x0(%rax,%rax,1)
+    1200:	movq   (%rax),%xmm0
+    1204:	pshufd $0xe5,%xmm0,%xmm1
+    1209:	movd   %xmm0,%edx
+    120d:	movd   %xmm1,%ecx
+    1211:	cmp    %edx,%ecx
+    1213:	jge    121e <target+0x4e>
+    1215:	pshufd $0xe1,%xmm0,%xmm0
+    121a:	movq   %xmm0,(%rax)
+    121e:	add    $0x4,%rax
+    1222:	cmp    %rdi,%rax
+    1225:	jne    1200 <target+0x30>
+    1227:	sub    $0x4,%rdi
+    122b:	cmp    %rsi,%rdi
+    122e:	jne    11f8 <target+0x28>
+    1230:	ret

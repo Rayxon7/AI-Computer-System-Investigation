@@ -1,0 +1,9 @@
+# sources: app, network, system
+10:00:00 | network | INFO | connection opened
+10:00:01 | system | ERROR | disk usage 100 percent
+10:00:02 | system | INFO | user logged in
+10:00:03 | app | ERROR | database slow
+10:00:04 | app | INFO | page loaded
+10:00:05 | app | ERROR | file save failed
+10:00:06 | app | INFO | page loaded
+10:00:07 | app | ERROR | website timeout

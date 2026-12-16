@@ -1,0 +1,5 @@
+0000000000001170 <target>:
+    1170:	cmp    %esi,%edi
+    1172:	mov    %esi,%eax
+    1174:	cmovge %edi,%eax
+    1177:	ret

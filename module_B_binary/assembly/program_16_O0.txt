@@ -1,0 +1,11 @@
+0000000000001139 <target>:
+    1139:	push   %rbp
+    113a:	mov    %rsp,%rbp
+    113d:	mov    %edi,-0x4(%rbp)
+    1140:	mov    -0x4(%rbp),%eax
+    1143:	and    $0x1,%eax
+    1146:	test   %eax,%eax
+    1148:	sete   %al
+    114b:	movzbl %al,%eax
+    114e:	pop    %rbp
+    114f:	ret

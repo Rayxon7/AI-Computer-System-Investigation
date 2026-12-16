@@ -1,0 +1,11 @@
+0000000000001170 <target>:
+    1170:	mov    $0x1,%eax
+    1175:	cmp    $0x1,%edi
+    1178:	jle    118d <target+0x1d>
+    117a:	nopw   0x0(%rax,%rax,1)
+    1180:	mov    %edi,%edx
+    1182:	sub    $0x1,%edi
+    1185:	imul   %edx,%eax
+    1188:	cmp    $0x1,%edi
+    118b:	jne    1180 <target+0x10>
+    118d:	ret

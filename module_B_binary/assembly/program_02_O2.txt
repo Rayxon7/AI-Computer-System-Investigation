@@ -1,0 +1,9 @@
+0000000000001170 <target>:
+    1170:	lea    (%rdi,%rdi,8),%edx
+    1173:	movslq %edx,%rax
+    1176:	sar    $0x1f,%edx
+    1179:	imul   $0x66666667,%rax,%rax
+    1180:	sar    $0x21,%rax
+    1184:	sub    %edx,%eax
+    1186:	add    $0x20,%eax
+    1189:	ret

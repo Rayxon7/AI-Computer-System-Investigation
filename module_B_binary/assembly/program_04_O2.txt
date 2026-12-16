@@ -1,0 +1,25 @@
+0000000000001170 <target>:
+    1170:	movzbl (%rdi),%eax
+    1173:	test   %al,%al
+    1175:	je     11b0 <target+0x40>
+    1177:	add    $0x1,%rdi
+    117b:	xor    %edx,%edx
+    117d:	mov    $0x104111,%ecx
+    1182:	nopw   0x0(%rax,%rax,1)
+    1188:	sub    $0x61,%eax
+    118b:	cmp    $0x14,%al
+    118d:	ja     119b <target+0x2b>
+    118f:	bt     %rax,%rcx
+    1193:	setb   %al
+    1196:	cmp    $0x1,%al
+    1198:	sbb    $0xffffffff,%edx
+    119b:	movzbl (%rdi),%eax
+    119e:	add    $0x1,%rdi
+    11a2:	test   %al,%al
+    11a4:	jne    1188 <target+0x18>
+    11a6:	mov    %edx,%eax
+    11a8:	ret
+    11a9:	nopl   0x0(%rax)
+    11b0:	xor    %edx,%edx
+    11b2:	mov    %edx,%eax
+    11b4:	ret

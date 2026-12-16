@@ -1,0 +1,8 @@
+# sources: app, system
+10:00:00 | system | ERROR | cpu temperature high
+10:00:01 | system | ERROR | cpu speed reduced
+10:00:02 | system | INFO | user logged in
+10:00:03 | app | ERROR | database slow
+10:00:04 | system | ERROR | service restarted
+10:00:05 | app | ERROR | website timeout
+10:00:06 | system | INFO | backup finished

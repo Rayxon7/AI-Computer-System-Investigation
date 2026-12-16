@@ -1,0 +1,26 @@
+Below is x86-64 assembly from a small, harmless C program.
+Explain in 2-3 short sentences what the function called 'target' does.
+Then answer these questions about the ORIGINAL C SOURCE CODE:
+- What is its purpose? Choose one name from this list:
+  absolute_value, add_two_numbers, array_maximum, array_sum, average_of_three, bubble_sort, celsius_to_fahrenheit, count_digits, count_vowels, factorial, fibonacci, greatest_common_divisor, is_even, is_prime, larger_of_two, leap_year, linear_search, power, string_length, sum_one_to_n
+- Does it use a loop?
+- Is it recursive (does it call itself)?
+- Does it use division or remainder (/ or %)?
+Finish with four lines in exactly this format:
+PURPOSE: name_from_the_list
+LOOP: yes or no
+RECURSION: yes or no
+DIVISION: yes or no
+
+ASSEMBLY:
+0000000000001170 <target>:
+    1170:	mov    $0x1,%eax
+    1175:	cmp    $0x1,%edi
+    1178:	jle    118d <target+0x1d>
+    117a:	nopw   0x0(%rax,%rax,1)
+    1180:	mov    %edi,%edx
+    1182:	sub    $0x1,%edi
+    1185:	imul   %edx,%eax
+    1188:	cmp    $0x1,%edi
+    118b:	jne    1180 <target+0x10>
+    118d:	ret

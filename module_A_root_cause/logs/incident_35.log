@@ -1,0 +1,8 @@
+# sources: app, network, system
+10:00:00 | app | INFO | page loaded
+10:00:01 | network | ERROR | traffic spike
+10:00:02 | network | INFO | connection opened
+10:00:03 | network | ERROR | connection limit reached
+10:00:04 | app | ERROR | website timeout
+10:00:05 | system | INFO | backup finished
+10:00:06 | app | INFO | page loaded

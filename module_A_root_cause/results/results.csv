@@ -1,0 +1,61 @@
+incident,true_cause,all_logs_available,rule_answer,rule_result,agent_answer,agent_result
+incident_01,malware_process,no,malware_process,correct,malware_process,correct
+incident_02,brute_force_login,yes,ddos_attack,wrong,brute_force_login,correct
+incident_03,disk_full,yes,disk_full,correct,disk_full,correct
+incident_04,brute_force_login,yes,ddos_attack,wrong,brute_force_login,correct
+incident_05,bad_update,no,bad_update,correct,bad_update,correct
+incident_06,bad_update,yes,bad_update,correct,bad_update,correct
+incident_07,ddos_attack,no,ddos_attack,correct,ddos_attack,correct
+incident_08,cooling_failure,no,cooling_failure,correct,cooling_failure,correct
+incident_09,bad_update,yes,ddos_attack,wrong,ddos_attack,wrong
+incident_10,brute_force_login,no,brute_force_login,correct,brute_force_login,correct
+incident_11,disk_full,no,disk_full,correct,disk_full,correct
+incident_12,disk_full,no,cooling_failure,wrong,disk_full,correct
+incident_13,malware_process,yes,malware_process,correct,malware_process,correct
+incident_14,malware_process,yes,malware_process,correct,malware_process,correct
+incident_15,brute_force_login,no,ddos_attack,wrong,brute_force_login,correct
+incident_16,disk_full,no,disk_full,correct,disk_full,correct
+incident_17,cooling_failure,no,cooling_failure,correct,cooling_failure,correct
+incident_18,ddos_attack,yes,ddos_attack,correct,ddos_attack,correct
+incident_19,bad_update,yes,bad_update,correct,bad_update,correct
+incident_20,bad_update,no,bad_update,correct,bad_update,correct
+incident_21,brute_force_login,no,brute_force_login,correct,brute_force_login,correct
+incident_22,bad_update,no,bad_update,correct,bad_update,correct
+incident_23,bad_update,yes,cooling_failure,wrong,bad_update cooling_failure ddos_attack disk_full,"unsure, truth included"
+incident_24,ddos_attack,yes,cooling_failure,wrong,ddos_attack,correct
+incident_25,ddos_attack,yes,ddos_attack,correct,ddos_attack,correct
+incident_26,cooling_failure,yes,cooling_failure,correct,cooling_failure,correct
+incident_27,bad_update,yes,bad_update,correct,bad_update,correct
+incident_28,ddos_attack,no,ddos_attack,correct,ddos_attack,correct
+incident_29,ddos_attack,yes,ddos_attack,correct,ddos_attack,correct
+incident_30,ddos_attack,yes,ddos_attack,correct,ddos_attack,correct
+incident_31,bad_update,no,,"unsure, truth missed",bad_update brute_force_login cooling_failure ddos_attack disk_full malware_process,"unsure, truth included"
+incident_32,disk_full,no,cooling_failure,wrong,disk_full,correct
+incident_33,ddos_attack,yes,ddos_attack,correct,ddos_attack,correct
+incident_34,malware_process,no,malware_process,correct,malware_process,correct
+incident_35,ddos_attack,yes,ddos_attack,correct,ddos_attack,correct
+incident_36,ddos_attack,yes,ddos_attack,correct,ddos_attack,correct
+incident_37,disk_full,yes,disk_full,correct,disk_full,correct
+incident_38,ddos_attack,no,cooling_failure,wrong,bad_update cooling_failure ddos_attack disk_full,"unsure, truth included"
+incident_39,disk_full,yes,disk_full,correct,disk_full,correct
+incident_40,disk_full,yes,disk_full,correct,disk_full,correct
+incident_41,malware_process,yes,malware_process,correct,malware_process,correct
+incident_42,ddos_attack,no,cooling_failure,wrong,bad_update cooling_failure ddos_attack disk_full,"unsure, truth included"
+incident_43,cooling_failure,no,cooling_failure,correct,cooling_failure,correct
+incident_44,disk_full,no,cooling_failure,wrong,disk_full,correct
+incident_45,malware_process,yes,malware_process,correct,malware_process,correct
+incident_46,cooling_failure,yes,cooling_failure,correct,cooling_failure,correct
+incident_47,cooling_failure,yes,cooling_failure,correct,bad_update cooling_failure ddos_attack disk_full,"unsure, truth included"
+incident_48,bad_update,no,bad_update,correct,bad_update,correct
+incident_49,brute_force_login,yes,ddos_attack,wrong,brute_force_login,correct
+incident_50,malware_process,no,malware_process,correct,malware_process,correct
+incident_51,bad_update,yes,bad_update,correct,bad_update,correct
+incident_52,disk_full,no,disk_full,correct,disk_full,correct
+incident_53,ddos_attack,yes,ddos_attack,correct,ddos_attack,correct
+incident_54,disk_full,yes,disk_full,correct,disk_full,correct
+incident_55,malware_process,yes,malware_process,correct,malware_process,correct
+incident_56,brute_force_login,no,brute_force_login,correct,brute_force_login,correct
+incident_57,disk_full,no,disk_full,correct,disk_full,correct
+incident_58,disk_full,yes,cooling_failure,wrong,disk_full,correct
+incident_59,disk_full,yes,disk_full,correct,disk_full,correct
+incident_60,malware_process,yes,malware_process,correct,malware_process,correct

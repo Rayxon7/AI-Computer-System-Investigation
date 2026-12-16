@@ -1,0 +1,6 @@
+# sources: app, network
+10:00:00 | app | INFO | page loaded
+10:00:01 | network | ERROR | traffic spike
+10:00:02 | app | INFO | page loaded
+10:00:03 | app | INFO | page loaded
+10:00:04 | app | ERROR | login page slow

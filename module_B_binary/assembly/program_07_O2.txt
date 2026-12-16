@@ -1,0 +1,16 @@
+0000000000001170 <target>:
+    1170:	test   %esi,%esi
+    1172:	jle    1190 <target+0x20>
+    1174:	movslq %esi,%rsi
+    1177:	xor    %eax,%eax
+    1179:	jmp    1189 <target+0x19>
+    117b:	nopl   0x0(%rax,%rax,1)
+    1180:	add    $0x1,%rax
+    1184:	cmp    %rsi,%rax
+    1187:	je     1190 <target+0x20>
+    1189:	cmp    %edx,(%rdi,%rax,4)
+    118c:	jne    1180 <target+0x10>
+    118e:	ret
+    118f:	nop
+    1190:	mov    $0xffffffff,%eax
+    1195:	ret

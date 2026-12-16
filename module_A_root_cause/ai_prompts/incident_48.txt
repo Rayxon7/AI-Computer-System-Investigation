@@ -1,0 +1,23 @@
+You are investigating a computer system failure.
+Possible root causes and the errors they create:
+- cooling_failure: cpu temperature high (system log); cpu speed reduced (system log); database slow (app log); website timeout (app log)
+- disk_full: disk usage 100 percent (system log); database slow (app log); file save failed (app log); website timeout (app log)
+- bad_update: service restarted (system log); file save failed (app log); website timeout (app log)
+- ddos_attack: traffic spike (network log); connection limit reached (network log); website timeout (app log)
+- brute_force_login: traffic spike (network log); many failed logins (system log); login page slow (app log)
+- malware_process: unknown process started (system log); cpu temperature high (system log); connection to unknown address (network log); database slow (app log)
+
+Some errors may be missing or unrelated. A log source may be missing too.
+Explain your reasoning in 2-3 short sentences.
+If you are not certain, name every cause that is still possible.
+Finish with one line in exactly this format:
+ANSWER: cause_name, cause_name
+
+LOG:
+# sources: network, system
+10:00:00 | system | INFO | user logged in
+10:00:01 | network | INFO | connection opened
+10:00:02 | system | ERROR | service restarted
+10:00:03 | system | INFO | backup finished
+10:00:04 | network | ERROR | traffic spike
+10:00:05 | system | INFO | user logged in

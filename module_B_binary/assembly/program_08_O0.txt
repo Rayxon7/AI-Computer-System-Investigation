@@ -1,0 +1,13 @@
+0000000000001139 <target>:
+    1139:	push   %rbp
+    113a:	mov    %rsp,%rbp
+    113d:	mov    %edi,-0x4(%rbp)
+    1140:	mov    %esi,-0x8(%rbp)
+    1143:	mov    -0x4(%rbp),%eax
+    1146:	cmp    -0x8(%rbp),%eax
+    1149:	jle    1150 <target+0x17>
+    114b:	mov    -0x4(%rbp),%eax
+    114e:	jmp    1153 <target+0x1a>
+    1150:	mov    -0x8(%rbp),%eax
+    1153:	pop    %rbp
+    1154:	ret

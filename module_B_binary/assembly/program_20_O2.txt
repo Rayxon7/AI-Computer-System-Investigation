@@ -1,0 +1,9 @@
+0000000000001170 <target>:
+    1170:	add    %esi,%edi
+    1172:	add    %edx,%edi
+    1174:	movslq %edi,%rax
+    1177:	sar    $0x1f,%edi
+    117a:	imul   $0x55555556,%rax,%rax
+    1181:	shr    $0x20,%rax
+    1185:	sub    %edi,%eax
+    1187:	ret

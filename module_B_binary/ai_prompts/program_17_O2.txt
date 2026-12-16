@@ -1,0 +1,37 @@
+Below is x86-64 assembly from a small, harmless C program.
+Explain in 2-3 short sentences what the function called 'target' does.
+Then answer these questions about the ORIGINAL C SOURCE CODE:
+- What is its purpose? Choose one name from this list:
+  absolute_value, add_two_numbers, array_maximum, array_sum, average_of_three, bubble_sort, celsius_to_fahrenheit, count_digits, count_vowels, factorial, fibonacci, greatest_common_divisor, is_even, is_prime, larger_of_two, leap_year, linear_search, power, string_length, sum_one_to_n
+- Does it use a loop?
+- Is it recursive (does it call itself)?
+- Does it use division or remainder (/ or %)?
+Finish with four lines in exactly this format:
+PURPOSE: name_from_the_list
+LOOP: yes or no
+RECURSION: yes or no
+DIVISION: yes or no
+
+ASSEMBLY:
+0000000000001170 <target>:
+    1170:	test   %esi,%esi
+    1172:	jle    11a0 <target+0x30>
+    1174:	xor    %edx,%edx
+    1176:	mov    $0x1,%eax
+    117b:	test   $0x1,%sil
+    117f:	je     1190 <target+0x20>
+    1181:	mov    %edi,%eax
+    1183:	mov    $0x1,%edx
+    1188:	cmp    $0x1,%esi
+    118b:	je     11a6 <target+0x36>
+    118d:	nopl   (%rax)
+    1190:	imul   %edi,%eax
+    1193:	add    $0x2,%edx
+    1196:	imul   %edi,%eax
+    1199:	cmp    %edx,%esi
+    119b:	jne    1190 <target+0x20>
+    119d:	ret
+    119e:	xchg   %ax,%ax
+    11a0:	mov    $0x1,%eax
+    11a5:	ret
+    11a6:	ret

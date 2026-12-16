@@ -1,0 +1,18 @@
+0000000000001180 <target>:
+    1180:	mov    %edi,%eax
+    1182:	test   %esi,%esi
+    1184:	jne    1192 <target+0x12>
+    1186:	jmp    11a0 <target+0x20>
+    1188:	nopl   0x0(%rax,%rax,1)
+    1190:	mov    %edx,%esi
+    1192:	cltd
+    1193:	idiv   %esi
+    1195:	mov    %esi,%eax
+    1197:	test   %edx,%edx
+    1199:	jne    1190 <target+0x10>
+    119b:	mov    %esi,%eax
+    119d:	ret
+    119e:	xchg   %ax,%ax
+    11a0:	mov    %edi,%esi
+    11a2:	mov    %esi,%eax
+    11a4:	ret

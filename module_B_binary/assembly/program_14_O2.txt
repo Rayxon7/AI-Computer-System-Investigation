@@ -1,0 +1,28 @@
+0000000000001190 <target>:
+    1190:	xor    %esi,%esi
+    1192:	cmp    $0x1,%edi
+    1195:	jle    11c0 <target+0x30>
+    1197:	cmp    $0x2,%edi
+    119a:	je     11cd <target+0x3d>
+    119c:	mov    %edi,%esi
+    119e:	and    $0x1,%esi
+    11a1:	je     11c0 <target+0x30>
+    11a3:	mov    $0x2,%ecx
+    11a8:	jmp    11b9 <target+0x29>
+    11aa:	nopw   0x0(%rax,%rax,1)
+    11b0:	mov    %edi,%eax
+    11b2:	cltd
+    11b3:	idiv   %ecx
+    11b5:	test   %edx,%edx
+    11b7:	je     11c8 <target+0x38>
+    11b9:	add    $0x1,%ecx
+    11bc:	cmp    %ecx,%edi
+    11be:	jne    11b0 <target+0x20>
+    11c0:	mov    %esi,%eax
+    11c2:	ret
+    11c3:	nopl   0x0(%rax,%rax,1)
+    11c8:	xor    %esi,%esi
+    11ca:	mov    %esi,%eax
+    11cc:	ret
+    11cd:	mov    $0x1,%esi
+    11d2:	jmp    11c0 <target+0x30>

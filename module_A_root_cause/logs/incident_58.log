@@ -1,0 +1,9 @@
+# sources: app, network, system
+10:00:00 | network | INFO | connection opened
+10:00:01 | app | ERROR | database slow
+10:00:02 | app | ERROR | file save failed
+10:00:03 | app | ERROR | website timeout
+10:00:04 | app | ERROR | database slow
+10:00:05 | network | INFO | connection opened
+10:00:06 | network | INFO | connection opened
+10:00:07 | network | INFO | connection opened

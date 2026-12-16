@@ -1,0 +1,5 @@
+# sources: app, network
+10:00:00 | app | INFO | page loaded
+10:00:01 | app | INFO | page loaded
+10:00:02 | app | ERROR | database slow
+10:00:03 | app | ERROR | file save failed

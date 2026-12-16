@@ -1,0 +1,5 @@
+0000000000001170 <target>:
+    1170:	mov    %edi,%eax
+    1172:	not    %eax
+    1174:	and    $0x1,%eax
+    1177:	ret

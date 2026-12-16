@@ -1,0 +1,8 @@
+target takes one integer, multiplies it by 9 (shl $3 plus an add), then divides by 5 and adds 32 (0x20). The division is done with the compiler's "magic number" trick: multiplying by 0x66666667 and shifting right by 33 bits in total, with a sign correction. This is the formula c * 9 / 5 + 32, which converts Celsius to Fahrenheit.
+
+There are no jumps, so there is no loop, and there are no call instructions, so there is no recursion. Although no idiv appears, the magic-number multiplication shows that the original C source used / 5.
+
+PURPOSE: celsius_to_fahrenheit
+LOOP: no
+RECURSION: no
+DIVISION: yes

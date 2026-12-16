@@ -1,0 +1,8 @@
+# sources: app, system
+10:00:00 | system | ERROR | service restarted
+10:00:01 | system | INFO | user logged in
+10:00:02 | app | INFO | page loaded
+10:00:03 | app | ERROR | file save failed
+10:00:04 | system | INFO | user logged in
+10:00:05 | system | INFO | user logged in
+10:00:06 | app | ERROR | website timeout

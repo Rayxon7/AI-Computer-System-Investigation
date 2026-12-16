@@ -1,0 +1,12 @@
+0000000000001180 <target>:
+    1180:	cmpb   $0x0,(%rdi)
+    1183:	je     11a0 <target+0x20>
+    1185:	sub    $0x8,%rsp
+    1189:	add    $0x1,%rdi
+    118d:	call   1030 <strlen@plt>
+    1192:	add    $0x8,%rsp
+    1196:	add    $0x1,%eax
+    1199:	ret
+    119a:	nopw   0x0(%rax,%rax,1)
+    11a0:	xor    %eax,%eax
+    11a2:	ret

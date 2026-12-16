@@ -1,0 +1,3 @@
+The only error is "many failed logins" in the system log, and only brute_force_login produces it; the other system entries are normal INFO messages. The network log is available but shows no traffic spike, which brute_force_login would normally cause, though some errors may be missing. The app log is not among the sources, so a slow login page could not have been seen, and no other cause has any supporting evidence.
+
+ANSWER: brute_force_login

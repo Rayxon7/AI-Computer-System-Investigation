@@ -1,0 +1,3 @@
+The network log shows both a traffic spike and "connection limit reached", and only ddos_attack produces both. Its third error, website timeout, would be in the app log, which is missing, so its absence doesn't count against this cause. brute_force_login also causes a traffic spike, but the system log is present and shows no "many failed logins", and that cause wouldn't explain the connection limit error.
+
+ANSWER: ddos_attack

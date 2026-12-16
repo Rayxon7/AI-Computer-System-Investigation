@@ -1,0 +1,7 @@
+# sources: app, network, system
+10:00:00 | system | INFO | backup finished
+10:00:01 | system | INFO | backup finished
+10:00:02 | system | ERROR | service restarted
+10:00:03 | system | INFO | user logged in
+10:00:04 | system | INFO | user logged in
+10:00:05 | app | ERROR | website timeout

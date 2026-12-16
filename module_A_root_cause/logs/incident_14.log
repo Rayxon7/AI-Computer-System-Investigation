@@ -1,0 +1,9 @@
+# sources: app, network, system
+10:00:00 | system | ERROR | unknown process started
+10:00:01 | app | INFO | page loaded
+10:00:02 | network | ERROR | connection to unknown address
+10:00:03 | system | INFO | user logged in
+10:00:04 | app | ERROR | database slow
+10:00:05 | system | INFO | user logged in
+10:00:06 | app | ERROR | database slow
+10:00:07 | system | INFO | backup finished

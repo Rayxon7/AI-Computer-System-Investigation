@@ -1,0 +1,3 @@
+The log shows a traffic spike and many failed logins, and brute_force_login is the only cause that produces both. The failed logins appear under no other cause, and the only missing sign is "login page slow", which may simply not have been logged. ddos_attack also creates a traffic spike, but its connection limit and website timeout errors are absent even though the network and app logs are present, and it would not explain the failed logins.
+
+ANSWER: brute_force_login

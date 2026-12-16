@@ -1,0 +1,11 @@
+target takes an array of integers and its length, and sorts the array in place in ascending order. It repeatedly walks through the array, comparing each element with the next one and swapping them if they are out of order. After each pass the largest remaining value has moved to the end, so the inner loop stops one element earlier each time (n - 1 - i).
+
+Purpose: This is a bubble sort, shown by the adjacent compare-and-swap inside two nested loops.
+Loop: Yes, there are two nested loops, with counters at -0xc(%rbp) (outer) and -0x8(%rbp) (inner).
+Recursion: No, the function contains no call instruction at all.
+Division or remainder: No, there is no idiv/div, and no shift or multiply pattern that would stand in for one. The lea 0x0(,%rax,4) instructions only scale indexes by the 4-byte size of an int.
+
+PURPOSE: bubble_sort
+LOOP: yes
+RECURSION: no
+DIVISION: no

@@ -1,0 +1,35 @@
+0000000000001139 <target>:
+    1139:	push   %rbp
+    113a:	mov    %rsp,%rbp
+    113d:	mov    %rdi,-0x18(%rbp)
+    1141:	movl   $0x0,-0x8(%rbp)
+    1148:	movl   $0x0,-0x4(%rbp)
+    114f:	jmp    118a <target+0x51>
+    1151:	mov    -0x4(%rbp),%eax
+    1154:	movslq %eax,%rdx
+    1157:	mov    -0x18(%rbp),%rax
+    115b:	add    %rdx,%rax
+    115e:	movzbl (%rax),%eax
+    1161:	mov    %al,-0x9(%rbp)
+    1164:	cmpb   $0x61,-0x9(%rbp)
+    1168:	je     1182 <target+0x49>
+    116a:	cmpb   $0x65,-0x9(%rbp)
+    116e:	je     1182 <target+0x49>
+    1170:	cmpb   $0x69,-0x9(%rbp)
+    1174:	je     1182 <target+0x49>
+    1176:	cmpb   $0x6f,-0x9(%rbp)
+    117a:	je     1182 <target+0x49>
+    117c:	cmpb   $0x75,-0x9(%rbp)
+    1180:	jne    1186 <target+0x4d>
+    1182:	addl   $0x1,-0x8(%rbp)
+    1186:	addl   $0x1,-0x4(%rbp)
+    118a:	mov    -0x4(%rbp),%eax
+    118d:	movslq %eax,%rdx
+    1190:	mov    -0x18(%rbp),%rax
+    1194:	add    %rdx,%rax
+    1197:	movzbl (%rax),%eax
+    119a:	test   %al,%al
+    119c:	jne    1151 <target+0x18>
+    119e:	mov    -0x8(%rbp),%eax
+    11a1:	pop    %rbp
+    11a2:	ret

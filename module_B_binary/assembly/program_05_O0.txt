@@ -1,0 +1,16 @@
+0000000000001139 <target>:
+    1139:	push   %rbp
+    113a:	mov    %rsp,%rbp
+    113d:	sub    $0x10,%rsp
+    1141:	mov    %edi,-0x4(%rbp)
+    1144:	cmpl   $0x1,-0x4(%rbp)
+    1148:	jg     1151 <target+0x18>
+    114a:	mov    $0x1,%eax
+    114f:	jmp    1162 <target+0x29>
+    1151:	mov    -0x4(%rbp),%eax
+    1154:	sub    $0x1,%eax
+    1157:	mov    %eax,%edi
+    1159:	call   1139 <target>
+    115e:	imul   -0x4(%rbp),%eax
+    1162:	leave
+    1163:	ret

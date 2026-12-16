@@ -1,0 +1,5 @@
+# sources: app, system
+10:00:00 | system | ERROR | many failed logins
+10:00:01 | app | ERROR | login page slow
+10:00:02 | system | INFO | backup finished
+10:00:03 | app | INFO | page loaded

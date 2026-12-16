@@ -1,0 +1,2 @@
+The log contains all three bad_update errors (service restarted, file save failed, website timeout), and they appear in a plausible order. The traffic spike is the only error bad_update doesn't explain, so it is probably unrelated. A ddos_attack fits less well: all log sources are present but "connection limit reached" is missing, and it would leave both the service restart and the file save failure unexplained.
+ANSWER: bad_update

@@ -1,0 +1,40 @@
+Below is x86-64 assembly from a small, harmless C program.
+Explain in 2-3 short sentences what the function called 'target' does.
+Then answer these questions about the ORIGINAL C SOURCE CODE:
+- What is its purpose? Choose one name from this list:
+  absolute_value, add_two_numbers, array_maximum, array_sum, average_of_three, bubble_sort, celsius_to_fahrenheit, count_digits, count_vowels, factorial, fibonacci, greatest_common_divisor, is_even, is_prime, larger_of_two, leap_year, linear_search, power, string_length, sum_one_to_n
+- Does it use a loop?
+- Is it recursive (does it call itself)?
+- Does it use division or remainder (/ or %)?
+Finish with four lines in exactly this format:
+PURPOSE: name_from_the_list
+LOOP: yes or no
+RECURSION: yes or no
+DIVISION: yes or no
+
+ASSEMBLY:
+0000000000001139 <target>:
+    1139:	push   %rbp
+    113a:	mov    %rsp,%rbp
+    113d:	mov    %edi,-0x14(%rbp)
+    1140:	cmpl   $0x1,-0x14(%rbp)
+    1144:	jg     114d <target+0x14>
+    1146:	mov    $0x0,%eax
+    114b:	jmp    117b <target+0x42>
+    114d:	movl   $0x2,-0x4(%rbp)
+    1154:	jmp    116e <target+0x35>
+    1156:	mov    -0x14(%rbp),%eax
+    1159:	cltd
+    115a:	idivl  -0x4(%rbp)
+    115d:	mov    %edx,%eax
+    115f:	test   %eax,%eax
+    1161:	jne    116a <target+0x31>
+    1163:	mov    $0x0,%eax
+    1168:	jmp    117b <target+0x42>
+    116a:	addl   $0x1,-0x4(%rbp)
+    116e:	mov    -0x4(%rbp),%eax
+    1171:	cmp    -0x14(%rbp),%eax
+    1174:	jl     1156 <target+0x1d>
+    1176:	mov    $0x1,%eax
+    117b:	pop    %rbp
+    117c:	ret

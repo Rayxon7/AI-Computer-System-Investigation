@@ -1,0 +1,5 @@
+# sources: network, system
+10:00:00 | system | INFO | user logged in
+10:00:01 | system | INFO | backup finished
+10:00:02 | system | ERROR | unknown process started
+10:00:03 | system | ERROR | cpu temperature high

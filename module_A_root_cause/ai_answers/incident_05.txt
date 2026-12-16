@@ -1,0 +1,3 @@
+The log contains "service restarted", "file save failed" and "website timeout", which is the complete set of errors for bad_update, and only that cause produces a service restart. Disk_full could also explain the save failure and timeout, but its "disk usage 100 percent" and "database slow" errors are absent even though both the system and app logs are available, and it would not explain the restart. The network log is missing, but ddos_attack would not explain the restart or the failed save, so bad_update is the only cause that fits well.
+
+ANSWER: bad_update

@@ -1,0 +1,9 @@
+# sources: app, network, system
+10:00:00 | system | INFO | user logged in
+10:00:01 | network | ERROR | traffic spike
+10:00:02 | system | INFO | user logged in
+10:00:03 | system | ERROR | service restarted
+10:00:04 | app | ERROR | file save failed
+10:00:05 | app | ERROR | website timeout
+10:00:06 | network | INFO | connection opened
+10:00:07 | network | INFO | connection opened

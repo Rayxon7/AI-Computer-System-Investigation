@@ -1,0 +1,7 @@
+# sources: app, network, system
+10:00:00 | app | INFO | page loaded
+10:00:01 | app | INFO | page loaded
+10:00:02 | system | ERROR | disk usage 100 percent
+10:00:03 | app | ERROR | website timeout
+10:00:04 | system | INFO | backup finished
+10:00:05 | network | INFO | connection opened

@@ -1,0 +1,3 @@
+"Connection to unknown address" is produced only by malware_process, and "database slow" also fits it, so this cause explains both errors. Its other two errors (unknown process started, cpu temperature high) would be in the system log, which is missing, so their absence doesn't count against it. Cooling_failure and disk_full could also cause the slow database, but they would require the unknown connection to be unrelated and their expected website timeout (plus file save failed for disk_full) to be missing from the available app log.
+
+ANSWER: malware_process

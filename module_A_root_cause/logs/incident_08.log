@@ -1,0 +1,7 @@
+# sources: network, system
+10:00:00 | network | INFO | connection opened
+10:00:01 | network | INFO | connection opened
+10:00:02 | system | ERROR | cpu temperature high
+10:00:03 | system | ERROR | cpu speed reduced
+10:00:04 | system | INFO | backup finished
+10:00:05 | network | INFO | connection opened

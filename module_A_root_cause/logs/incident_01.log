@@ -1,0 +1,4 @@
+# sources: app, network
+10:00:00 | app | INFO | page loaded
+10:00:01 | network | ERROR | connection to unknown address
+10:00:02 | app | ERROR | database slow

@@ -1,0 +1,10 @@
+# sources: app, network, system
+10:00:00 | system | ERROR | disk usage 100 percent
+10:00:01 | system | ERROR | cpu speed reduced
+10:00:02 | app | ERROR | database slow
+10:00:03 | system | INFO | user logged in
+10:00:04 | system | INFO | backup finished
+10:00:05 | network | INFO | connection opened
+10:00:06 | app | ERROR | file save failed
+10:00:07 | app | ERROR | website timeout
+10:00:08 | system | INFO | user logged in

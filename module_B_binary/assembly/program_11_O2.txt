@@ -1,0 +1,308 @@
+0000000000001170 <target>:
+    1170:	push   %r15
+    1172:	push   %r14
+    1174:	mov    %edi,%r14d
+    1177:	push   %r13
+    1179:	push   %r12
+    117b:	push   %rbp
+    117c:	push   %rbx
+    117d:	sub    $0x68,%rsp
+    1181:	cmp    $0x1,%edi
+    1184:	jle    159b <target+0x42b>
+    118a:	lea    -0x1(%rdi),%edx
+    118d:	mov    %edi,%ebx
+    118f:	xor    %ebp,%ebp
+    1191:	mov    %edx,%eax
+    1193:	and    $0xfffffffe,%eax
+    1196:	sub    %eax,%ebx
+    1198:	mov    %edx,%eax
+    119a:	mov    %ebx,%r13d
+    119d:	mov    %ebp,%ebx
+    119f:	mov    %edi,%ebp
+    11a1:	cmp    %r13d,%ebp
+    11a4:	je     1597 <target+0x427>
+    11aa:	sub    $0x2,%ebp
+    11ad:	mov    %eax,%r14d
+    11b0:	xor    %r15d,%r15d
+    11b3:	mov    %r13d,%esi
+    11b6:	mov    %ebp,%edx
+    11b8:	mov    %ebx,0x24(%rsp)
+    11bc:	mov    %r15d,%r13d
+    11bf:	mov    %esi,%r15d
+    11c2:	and    $0xfffffffe,%edx
+    11c5:	sub    %edx,%r14d
+    11c8:	mov    %r14d,%ebx
+    11cb:	lea    -0x1(%rax),%ecx
+    11ce:	mov    %ecx,%edx
+    11d0:	cmp    %ebx,%eax
+    11d2:	je     156d <target+0x3fd>
+    11d8:	sub    $0x2,%eax
+    11db:	mov    %edx,%esi
+    11dd:	xor    %r12d,%r12d
+    11e0:	mov    %ebp,%r14d
+    11e3:	mov    %eax,%ecx
+    11e5:	mov    %eax,0x28(%rsp)
+    11e9:	and    $0xfffffffe,%ecx
+    11ec:	sub    %ecx,%esi
+    11ee:	mov    %esi,0x40(%rsp)
+    11f2:	lea    -0x1(%rdx),%ecx
+    11f5:	mov    %ecx,%r8d
+    11f8:	cmp    %edx,0x40(%rsp)
+    11fc:	je     1549 <target+0x3d9>
+    1202:	lea    -0x2(%rdx),%ecx
+    1205:	mov    %r8d,%eax
+    1208:	mov    %ebx,0x30(%rsp)
+    120c:	xor    %ebp,%ebp
+    120e:	mov    %ecx,%edx
+    1210:	mov    %ecx,0x34(%rsp)
+    1214:	and    $0xfffffffe,%edx
+    1217:	mov    %r12d,0x2c(%rsp)
+    121c:	mov    %r14d,%r12d
+    121f:	mov    %ebp,%r14d
+    1222:	sub    %edx,%eax
+    1224:	mov    %r15d,%ebp
+    1227:	mov    %r13d,%r15d
+    122a:	mov    %eax,0x3c(%rsp)
+    122e:	lea    -0x1(%r8),%edx
+    1232:	mov    %edx,%r11d
+    1235:	cmp    %r8d,0x3c(%rsp)
+    123a:	je     1503 <target+0x393>
+    1240:	sub    $0x2,%r8d
+    1244:	mov    %r11d,%ebx
+    1247:	mov    %r14d,%ecx
+    124a:	xor    %r13d,%r13d
+    124d:	mov    %r8d,%edx
+    1250:	mov    %r8d,0x38(%rsp)
+    1255:	mov    %r15d,%esi
+    1258:	and    $0xfffffffe,%edx
+    125b:	sub    %edx,%ebx
+    125d:	mov    %ebp,%edx
+    125f:	mov    %ebx,%r14d
+    1262:	mov    %r12d,%ebx
+    1265:	lea    -0x1(%r11),%edi
+    1269:	mov    %edi,%eax
+    126b:	cmp    %r11d,%r14d
+    126e:	je     14bf <target+0x34f>
+    1274:	lea    -0x2(%r11),%r12d
+    1278:	mov    %eax,%r10d
+    127b:	xor    %r15d,%r15d
+    127e:	mov    %r12d,%edi
+    1281:	mov    %r12d,0x4(%rsp)
+    1286:	and    $0xfffffffe,%edi
+    1289:	sub    %edi,%r10d
+    128c:	mov    %r10d,0xc(%rsp)
+    1291:	nopl   0x0(%rax)
+    1298:	lea    -0x1(%rax),%edi
+    129b:	mov    %edi,%ebp
+    129d:	cmp    %eax,0xc(%rsp)
+    12a1:	je     1498 <target+0x328>
+    12a7:	lea    -0x2(%rax),%r11d
+    12ab:	lea    -0x5(%rax),%r9d
+    12af:	lea    -0x3(%rax),%r12d
+    12b3:	lea    -0x4(%rax),%r8d
+    12b7:	mov    %r11d,%eax
+    12ba:	and    $0xfffffffe,%eax
+    12bd:	mov    %r8d,%r10d
+    12c0:	sub    %eax,%edi
+    12c2:	xor    %eax,%eax
+    12c4:	mov    %edi,0x1c(%rsp)
+    12c8:	mov    %r9d,%edi
+    12cb:	mov    %r12d,%r9d
+    12ce:	mov    0x1c(%rsp),%r8d
+    12d3:	cmp    %r8d,%ebp
+    12d6:	je     14e0 <target+0x370>
+    12dc:	mov    %r9d,%r8d
+    12df:	lea    -0x4(%rbp),%r12d
+    12e3:	mov    %esi,0x10(%rsp)
+    12e7:	mov    %edi,%esi
+    12e9:	and    $0xfffffffe,%r8d
+    12ed:	mov    %ecx,0x14(%rsp)
+    12f1:	mov    %eax,%ecx
+    12f3:	sub    %r8d,%r12d
+    12f6:	mov    %r10d,%r8d
+    12f9:	mov    %edx,0x18(%rsp)
+    12fd:	and    $0xfffffffe,%r8d
+    1301:	mov    %r12d,0x8(%rsp)
+    1306:	lea    -0x6(%rbp),%r12d
+    130a:	sub    %r8d,%r12d
+    130d:	movl   $0x0,(%rsp)
+    1314:	mov    %ebx,%r8d
+    1317:	mov    %r12d,0x20(%rsp)
+    131c:	mov    %edi,%r12d
+    131f:	lea    0x2(%r12),%edx
+    1324:	cmp    %r12d,0x8(%rsp)
+    1329:	je     13a8 <target+0x238>
+    132b:	xor    %ebx,%ebx
+    132d:	lea    -0x1(%rdx),%edi
+    1330:	mov    %r11d,0x5c(%rsp)
+    1335:	mov    %r8d,0x58(%rsp)
+    133a:	mov    %r9d,0x54(%rsp)
+    133f:	mov    %esi,0x50(%rsp)
+    1343:	mov    %r10d,0x4c(%rsp)
+    1348:	mov    %ecx,0x48(%rsp)
+    134c:	mov    %edx,0x44(%rsp)
+    1350:	call   1170 <target>
+    1355:	mov    0x44(%rsp),%edx
+    1359:	mov    0x48(%rsp),%ecx
+    135d:	add    %eax,%ebx
+    135f:	mov    0x4c(%rsp),%r10d
+    1364:	mov    0x50(%rsp),%esi
+    1368:	sub    $0x2,%edx
+    136b:	mov    0x54(%rsp),%r9d
+    1370:	mov    0x58(%rsp),%r8d
+    1375:	cmp    $0x1,%edx
+    1378:	mov    0x5c(%rsp),%r11d
+    137d:	jg     132d <target+0x1bd>
+    137f:	mov    %r12d,%eax
+    1382:	and    $0x1,%eax
+    1385:	add    %ebx,%eax
+    1387:	add    %eax,(%rsp)
+    138a:	lea    -0x2(%r12),%eax
+    138f:	cmp    %eax,0x20(%rsp)
+    1393:	je     1528 <target+0x3b8>
+    1399:	mov    %eax,%r12d
+    139c:	lea    0x2(%r12),%edx
+    13a1:	cmp    %r12d,0x8(%rsp)
+    13a6:	jne    132b <target+0x1bb>
+    13a8:	mov    (%rsp),%r12d
+    13ac:	mov    %ecx,%eax
+    13ae:	mov    %esi,%edi
+    13b0:	mov    %r8d,%ebx
+    13b3:	mov    0x14(%rsp),%ecx
+    13b7:	mov    %edx,%r8d
+    13ba:	mov    0x10(%rsp),%esi
+    13be:	mov    0x18(%rsp),%edx
+    13c2:	add    %r12d,%r8d
+    13c5:	sub    $0x2,%ebp
+    13c8:	add    %r8d,%eax
+    13cb:	sub    $0x2,%r9d
+    13cf:	sub    $0x2,%edi
+    13d2:	sub    $0x2,%r10d
+    13d6:	cmp    $0x1,%ebp
+    13d9:	jne    12ce <target+0x15e>
+    13df:	lea    0x1(%rax),%r10d
+    13e3:	mov    %r11d,%eax
+    13e6:	add    %r10d,%r15d
+    13e9:	cmp    $0x1,%r11d
+    13ed:	jne    1298 <target+0x128>
+    13f3:	mov    0x4(%rsp),%r12d
+    13f8:	lea    0x1(%r15),%edi
+    13fc:	mov    %r12d,%r11d
+    13ff:	add    %edi,%r13d
+    1402:	cmp    $0x1,%r12d
+    1406:	jne    1265 <target+0xf5>
+    140c:	mov    0x38(%rsp),%r8d
+    1411:	mov    %esi,%r15d
+    1414:	mov    %ecx,%r14d
+    1417:	mov    %edx,%ebp
+    1419:	mov    %ebx,%r12d
+    141c:	lea    0x1(%r13),%edi
+    1420:	add    %edi,%r14d
+    1423:	cmp    $0x1,%r8d
+    1427:	jne    122e <target+0xbe>
+    142d:	mov    %r15d,%r13d
+    1430:	mov    0x30(%rsp),%ebx
+    1434:	mov    %ebp,%r15d
+    1437:	mov    0x34(%rsp),%ecx
+    143b:	mov    %r14d,%ebp
+    143e:	mov    %r12d,%r14d
+    1441:	mov    0x2c(%rsp),%r12d
+    1446:	lea    0x1(%rbp),%edi
+    1449:	mov    %ecx,%edx
+    144b:	add    %edi,%r12d
+    144e:	cmp    $0x1,%ecx
+    1451:	jne    11f2 <target+0x82>
+    1457:	mov    0x28(%rsp),%eax
+    145b:	lea    0x1(%r12),%edx
+    1460:	mov    %r14d,%ebp
+    1463:	add    %edx,%r13d
+    1466:	cmp    $0x1,%eax
+    1469:	jne    11cb <target+0x5b>
+    146f:	mov    %r15d,%eax
+    1472:	mov    0x24(%rsp),%ebx
+    1476:	mov    %r13d,%r15d
+    1479:	mov    %eax,%r13d
+    147c:	lea    0x1(%r15),%eax
+    1480:	add    %eax,%ebx
+    1482:	cmp    $0x1,%ebp
+    1485:	jne    1589 <target+0x419>
+    148b:	lea    0x1(%rbx),%r14d
+    148f:	jmp    159b <target+0x42b>
+    1494:	nopl   0x0(%rax)
+    1498:	mov    0x4(%rsp),%r12d
+    149d:	add    %r15d,%edi
+    14a0:	add    %edi,%r13d
+    14a3:	mov    %r12d,%r11d
+    14a6:	cmp    $0x1,%r12d
+    14aa:	je     140c <target+0x29c>
+    14b0:	lea    -0x1(%r11),%edi
+    14b4:	mov    %edi,%eax
+    14b6:	cmp    %r11d,%r14d
+    14b9:	jne    1274 <target+0x104>
+    14bf:	mov    0x38(%rsp),%r8d
+    14c4:	mov    %esi,%r15d
+    14c7:	mov    %ecx,%r14d
+    14ca:	mov    %edx,%ebp
+    14cc:	mov    %ebx,%r12d
+    14cf:	add    %r13d,%edi
+    14d2:	jmp    1420 <target+0x2b0>
+    14d7:	nopw   0x0(%rax,%rax,1)
+    14e0:	lea    -0x1(%rbp,%rax,1),%r10d
+    14e5:	mov    %r11d,%eax
+    14e8:	add    %r10d,%r15d
+    14eb:	cmp    $0x1,%r11d
+    14ef:	jne    1298 <target+0x128>
+    14f5:	mov    0x4(%rsp),%r12d
+    14fa:	lea    0x1(%r15),%edi
+    14fe:	jmp    13fc <target+0x28c>
+    1503:	mov    %r15d,%r13d
+    1506:	mov    %ebp,%r15d
+    1509:	mov    %r14d,%ebp
+    150c:	mov    0x30(%rsp),%ebx
+    1510:	mov    %r12d,%r14d
+    1513:	mov    0x34(%rsp),%ecx
+    1517:	mov    0x2c(%rsp),%r12d
+    151c:	lea    (%rdx,%rbp,1),%edi
+    151f:	jmp    1449 <target+0x2d9>
+    1524:	nopl   0x0(%rax)
+    1528:	mov    %r8d,%ebx
+    152b:	mov    (%rsp),%r8d
+    152f:	mov    %ecx,%eax
+    1531:	mov    %esi,%edi
+    1533:	mov    0x14(%rsp),%ecx
+    1537:	mov    0x10(%rsp),%esi
+    153b:	mov    0x18(%rsp),%edx
+    153f:	lea    0x1(%r8,%r12,1),%r8d
+    1544:	jmp    13c5 <target+0x255>
+    1549:	mov    0x28(%rsp),%eax
+    154d:	lea    (%rcx,%r12,1),%edx
+    1551:	mov    %r14d,%ebp
+    1554:	add    %edx,%r13d
+    1557:	cmp    $0x1,%eax
+    155a:	je     146f <target+0x2ff>
+    1560:	lea    -0x1(%rax),%ecx
+    1563:	mov    %ecx,%edx
+    1565:	cmp    %ebx,%eax
+    1567:	jne    11d8 <target+0x68>
+    156d:	mov    %r15d,%eax
+    1570:	mov    0x24(%rsp),%ebx
+    1574:	mov    %r13d,%r15d
+    1577:	mov    %eax,%r13d
+    157a:	lea    (%rcx,%r15,1),%eax
+    157e:	add    %eax,%ebx
+    1580:	cmp    $0x1,%ebp
+    1583:	je     148b <target+0x31b>
+    1589:	lea    -0x1(%rbp),%edx
+    158c:	mov    %edx,%eax
+    158e:	cmp    %r13d,%ebp
+    1591:	jne    11aa <target+0x3a>
+    1597:	lea    (%rdx,%rbx,1),%r14d
+    159b:	add    $0x68,%rsp
+    159f:	mov    %r14d,%eax
+    15a2:	pop    %rbx
+    15a3:	pop    %rbp
+    15a4:	pop    %r12
+    15a6:	pop    %r13
+    15a8:	pop    %r14
+    15aa:	pop    %r15
+    15ac:	ret

@@ -1,0 +1,44 @@
+Below is x86-64 assembly from a small, harmless C program.
+Explain in 2-3 short sentences what the function called 'target' does.
+Then answer these questions about the ORIGINAL C SOURCE CODE:
+- What is its purpose? Choose one name from this list:
+  absolute_value, add_two_numbers, array_maximum, array_sum, average_of_three, bubble_sort, celsius_to_fahrenheit, count_digits, count_vowels, factorial, fibonacci, greatest_common_divisor, is_even, is_prime, larger_of_two, leap_year, linear_search, power, string_length, sum_one_to_n
+- Does it use a loop?
+- Is it recursive (does it call itself)?
+- Does it use division or remainder (/ or %)?
+Finish with four lines in exactly this format:
+PURPOSE: name_from_the_list
+LOOP: yes or no
+RECURSION: yes or no
+DIVISION: yes or no
+
+ASSEMBLY:
+0000000000001170 <target>:
+    1170:	mov    (%rdi),%eax
+    1172:	cmp    $0x1,%esi
+    1175:	jle    11b8 <target+0x48>
+    1177:	lea    -0x2(%rsi),%ecx
+    117a:	lea    0x4(%rdi),%rdx
+    117e:	lea    0x8(%rdi,%rcx,4),%rsi
+    1183:	mov    %rsi,%rcx
+    1186:	sub    %rdx,%rcx
+    1189:	and    $0x4,%ecx
+    118c:	je     11a0 <target+0x30>
+    118e:	mov    (%rdx),%edx
+    1190:	cmp    %edx,%eax
+    1192:	cmovl  %edx,%eax
+    1195:	lea    0x8(%rdi),%rdx
+    1199:	cmp    %rsi,%rdx
+    119c:	je     11b9 <target+0x49>
+    119e:	xchg   %ax,%ax
+    11a0:	mov    (%rdx),%ecx
+    11a2:	cmp    %ecx,%eax
+    11a4:	cmovl  %ecx,%eax
+    11a7:	mov    0x4(%rdx),%ecx
+    11aa:	cmp    %ecx,%eax
+    11ac:	cmovl  %ecx,%eax
+    11af:	add    $0x8,%rdx
+    11b3:	cmp    %rsi,%rdx
+    11b6:	jne    11a0 <target+0x30>
+    11b8:	ret
+    11b9:	ret

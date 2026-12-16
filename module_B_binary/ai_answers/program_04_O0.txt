@@ -1,0 +1,11 @@
+target walks through a null-terminated string one character at a time until it reaches the terminating zero byte. It compares each character with 0x61, 0x65, 0x69, 0x6f and 0x75 (the lowercase letters 'a', 'e', 'i', 'o' and 'u') and adds one to a counter on a match. It then returns that counter, the number of lowercase vowels in the string.
+
+Purpose: It counts vowels, so the matching name is count_vowels.
+Loop: Yes. The jump at 119c goes back to 1151 while the current character is non-zero, which fits a for or while loop over an index.
+Recursion: No. The function contains no call instruction.
+Division or remainder: No. There is no div or idiv, and no shift or multiply sequence that would stand in for one.
+
+PURPOSE: count_vowels
+LOOP: yes
+RECURSION: no
+DIVISION: no

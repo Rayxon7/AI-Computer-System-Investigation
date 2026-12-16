@@ -1,0 +1,41 @@
+0000000000001139 <target>:
+    1139:	push   %rbp
+    113a:	mov    %rsp,%rbp
+    113d:	mov    %edi,-0x4(%rbp)
+    1140:	mov    -0x4(%rbp),%edx
+    1143:	movslq %edx,%rax
+    1146:	imul   $0x51eb851f,%rax,%rax
+    114d:	shr    $0x20,%rax
+    1151:	sar    $0x7,%eax
+    1154:	mov    %edx,%ecx
+    1156:	sar    $0x1f,%ecx
+    1159:	sub    %ecx,%eax
+    115b:	imul   $0x190,%eax,%ecx
+    1161:	mov    %edx,%eax
+    1163:	sub    %ecx,%eax
+    1165:	test   %eax,%eax
+    1167:	jne    1170 <target+0x37>
+    1169:	mov    $0x1,%eax
+    116e:	jmp    11ab <target+0x72>
+    1170:	mov    -0x4(%rbp),%edx
+    1173:	movslq %edx,%rax
+    1176:	imul   $0x51eb851f,%rax,%rax
+    117d:	shr    $0x20,%rax
+    1181:	sar    $0x5,%eax
+    1184:	mov    %edx,%ecx
+    1186:	sar    $0x1f,%ecx
+    1189:	sub    %ecx,%eax
+    118b:	imul   $0x64,%eax,%ecx
+    118e:	mov    %edx,%eax
+    1190:	sub    %ecx,%eax
+    1192:	test   %eax,%eax
+    1194:	jne    119d <target+0x64>
+    1196:	mov    $0x0,%eax
+    119b:	jmp    11ab <target+0x72>
+    119d:	mov    -0x4(%rbp),%eax
+    11a0:	and    $0x3,%eax
+    11a3:	test   %eax,%eax
+    11a5:	sete   %al
+    11a8:	movzbl %al,%eax
+    11ab:	pop    %rbp
+    11ac:	ret

@@ -1,0 +1,5 @@
+# sources: network, system
+10:00:00 | network | ERROR | traffic spike
+10:00:01 | system | INFO | user logged in
+10:00:02 | network | ERROR | connection limit reached
+10:00:03 | system | INFO | backup finished

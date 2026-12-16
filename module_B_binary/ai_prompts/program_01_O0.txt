@@ -1,0 +1,34 @@
+Below is x86-64 assembly from a small, harmless C program.
+Explain in 2-3 short sentences what the function called 'target' does.
+Then answer these questions about the ORIGINAL C SOURCE CODE:
+- What is its purpose? Choose one name from this list:
+  absolute_value, add_two_numbers, array_maximum, array_sum, average_of_three, bubble_sort, celsius_to_fahrenheit, count_digits, count_vowels, factorial, fibonacci, greatest_common_divisor, is_even, is_prime, larger_of_two, leap_year, linear_search, power, string_length, sum_one_to_n
+- Does it use a loop?
+- Is it recursive (does it call itself)?
+- Does it use division or remainder (/ or %)?
+Finish with four lines in exactly this format:
+PURPOSE: name_from_the_list
+LOOP: yes or no
+RECURSION: yes or no
+DIVISION: yes or no
+
+ASSEMBLY:
+0000000000001139 <target>:
+    1139:	push   %rbp
+    113a:	mov    %rsp,%rbp
+    113d:	sub    $0x10,%rsp
+    1141:	mov    %edi,-0x4(%rbp)
+    1144:	mov    %esi,-0x8(%rbp)
+    1147:	cmpl   $0x0,-0x8(%rbp)
+    114b:	jne    1152 <target+0x19>
+    114d:	mov    -0x4(%rbp),%eax
+    1150:	jmp    1165 <target+0x2c>
+    1152:	mov    -0x4(%rbp),%eax
+    1155:	cltd
+    1156:	idivl  -0x8(%rbp)
+    1159:	mov    -0x8(%rbp),%eax
+    115c:	mov    %edx,%esi
+    115e:	mov    %eax,%edi
+    1160:	call   1139 <target>
+    1165:	leave
+    1166:	ret

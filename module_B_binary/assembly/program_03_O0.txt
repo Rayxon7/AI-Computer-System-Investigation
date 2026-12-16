@@ -1,0 +1,67 @@
+0000000000001149 <target>:
+    1149:	push   %rbp
+    114a:	mov    %rsp,%rbp
+    114d:	mov    %rdi,-0x18(%rbp)
+    1151:	mov    %esi,-0x1c(%rbp)
+    1154:	movl   $0x0,-0xc(%rbp)
+    115b:	jmp    1221 <target+0xd8>
+    1160:	movl   $0x0,-0x8(%rbp)
+    1167:	jmp    120b <target+0xc2>
+    116c:	mov    -0x8(%rbp),%eax
+    116f:	cltq
+    1171:	lea    0x0(,%rax,4),%rdx
+    1179:	mov    -0x18(%rbp),%rax
+    117d:	add    %rdx,%rax
+    1180:	mov    (%rax),%edx
+    1182:	mov    -0x8(%rbp),%eax
+    1185:	cltq
+    1187:	add    $0x1,%rax
+    118b:	lea    0x0(,%rax,4),%rcx
+    1193:	mov    -0x18(%rbp),%rax
+    1197:	add    %rcx,%rax
+    119a:	mov    (%rax),%eax
+    119c:	cmp    %eax,%edx
+    119e:	jle    1207 <target+0xbe>
+    11a0:	mov    -0x8(%rbp),%eax
+    11a3:	cltq
+    11a5:	lea    0x0(,%rax,4),%rdx
+    11ad:	mov    -0x18(%rbp),%rax
+    11b1:	add    %rdx,%rax
+    11b4:	mov    (%rax),%eax
+    11b6:	mov    %eax,-0x4(%rbp)
+    11b9:	mov    -0x8(%rbp),%eax
+    11bc:	cltq
+    11be:	add    $0x1,%rax
+    11c2:	lea    0x0(,%rax,4),%rdx
+    11ca:	mov    -0x18(%rbp),%rax
+    11ce:	add    %rdx,%rax
+    11d1:	mov    -0x8(%rbp),%edx
+    11d4:	movslq %edx,%rdx
+    11d7:	lea    0x0(,%rdx,4),%rcx
+    11df:	mov    -0x18(%rbp),%rdx
+    11e3:	add    %rcx,%rdx
+    11e6:	mov    (%rax),%eax
+    11e8:	mov    %eax,(%rdx)
+    11ea:	mov    -0x8(%rbp),%eax
+    11ed:	cltq
+    11ef:	add    $0x1,%rax
+    11f3:	lea    0x0(,%rax,4),%rdx
+    11fb:	mov    -0x18(%rbp),%rax
+    11ff:	add    %rax,%rdx
+    1202:	mov    -0x4(%rbp),%eax
+    1205:	mov    %eax,(%rdx)
+    1207:	addl   $0x1,-0x8(%rbp)
+    120b:	mov    -0x1c(%rbp),%eax
+    120e:	sub    $0x1,%eax
+    1211:	sub    -0xc(%rbp),%eax
+    1214:	cmp    %eax,-0x8(%rbp)
+    1217:	jl     116c <target+0x23>
+    121d:	addl   $0x1,-0xc(%rbp)
+    1221:	mov    -0x1c(%rbp),%eax
+    1224:	sub    $0x1,%eax
+    1227:	cmp    %eax,-0xc(%rbp)
+    122a:	jl     1160 <target+0x17>
+    1230:	nop
+    1231:	nop
+    1232:	pop    %rbp
+    1233:	ret

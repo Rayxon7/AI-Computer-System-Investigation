@@ -1,0 +1,11 @@
+target takes two integers, a and b, and returns a if b is 0. Otherwise it calls itself with (b, a % b). This is Euclid's algorithm for the greatest common divisor.
+
+Purpose: It computes the greatest common divisor of two integers.
+Loop: No. The only jumps go forward, for the if/else, and nothing branches backward.
+Recursive: Yes. The instruction at 1160 is call 1139 <target>, so the function calls itself.
+Division or remainder: Yes. cltd and idivl perform a signed division, and the code uses the remainder from %edx, which corresponds to % in C.
+
+PURPOSE: greatest_common_divisor
+LOOP: no
+RECURSION: yes
+DIVISION: yes

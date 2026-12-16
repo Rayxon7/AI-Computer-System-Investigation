@@ -1,0 +1,3 @@
+# sources: network, system
+10:00:00 | system | INFO | backup finished
+10:00:01 | system | ERROR | disk usage 100 percent

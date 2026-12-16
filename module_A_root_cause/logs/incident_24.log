@@ -1,0 +1,9 @@
+# sources: app, network, system
+10:00:00 | app | ERROR | website timeout
+10:00:01 | system | INFO | user logged in
+10:00:02 | network | ERROR | traffic spike
+10:00:03 | system | INFO | user logged in
+10:00:04 | system | INFO | user logged in
+10:00:05 | network | ERROR | connection limit reached
+10:00:06 | app | ERROR | website timeout
+10:00:07 | app | INFO | page loaded

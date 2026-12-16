@@ -1,0 +1,10 @@
+# sources: app, network, system
+10:00:00 | app | INFO | page loaded
+10:00:01 | system | INFO | backup finished
+10:00:02 | system | ERROR | unknown process started
+10:00:03 | app | INFO | page loaded
+10:00:04 | network | ERROR | connection limit reached
+10:00:05 | system | ERROR | cpu temperature high
+10:00:06 | network | ERROR | connection to unknown address
+10:00:07 | app | INFO | page loaded
+10:00:08 | app | ERROR | database slow
