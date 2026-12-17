@@ -37,7 +37,7 @@ The AI model was Claude (Anthropic). It was tested on incidents 1-10.
 1. *Simple rules:* a backward jump means a loop, a call to itself means recursion, and a `div` instruction means division.
 2. *AI model:* answers the same three questions and also chooses the program's purpose from 20 names.
 
-Claude was tested on programs 1-5 at O0. It has not been tested at O2 yet.
+Claude was tested on programs 1-5 at both O0 and O2.
 
 **Scoring.** Every answer is compared with the original C source. Remainder (`%`) counts as division.
 

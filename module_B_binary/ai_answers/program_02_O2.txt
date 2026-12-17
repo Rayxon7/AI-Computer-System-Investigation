@@ -1,0 +1,11 @@
+target multiplies its integer argument by 9, divides the result by 5, and adds 32. The multiply by 0x66666667 followed by a total right shift of 33 bits is the compiler's replacement for signed division by 5, and the sub of the sign bit makes it round toward zero. This is the integer formula c * 9 / 5 + 32, which converts Celsius to Fahrenheit.
+
+Purpose: It converts a Celsius temperature to Fahrenheit.
+Loop: No, the code runs straight through with no backward jumps.
+Recursion: No, there is no call instruction or any sign of a recursive call that was optimized away.
+Division: Yes, the source divides by 5, even though no idiv instruction appears in the assembly.
+
+PURPOSE: celsius_to_fahrenheit
+LOOP: no
+RECURSION: no
+DIVISION: yes

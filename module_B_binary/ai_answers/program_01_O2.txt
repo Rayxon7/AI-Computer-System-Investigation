@@ -1,0 +1,11 @@
+target repeatedly divides its first argument by the second, then replaces the pair (a, b) with (b, a % b) until the remainder is zero. It returns the last non-zero value, and if b starts at 0 it simply returns a. This is Euclid's algorithm for the greatest common divisor of two signed integers.
+
+Purpose: greatest common divisor.
+Loop: Yes, most likely. The backward jump at 1199 to 1190 forms a loop.
+Recursion: Most likely not. There is no call instruction, although a compiler can turn a tail-recursive version into this same kind of loop, so the assembly alone can't fully rule it out.
+Division: Yes. cltd and idiv perform a signed division, and the code uses the remainder in %edx, which matches % in the source.
+
+PURPOSE: greatest_common_divisor
+LOOP: yes
+RECURSION: no
+DIVISION: yes

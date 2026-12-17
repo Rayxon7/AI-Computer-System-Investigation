@@ -7,7 +7,7 @@ A small research project with two questions:
 
 Each module compares simple, non-AI methods with an AI language model. Everything is written in beginner-level Python and uses only Python's built-in libraries.
 
-**Status:** the main experiments are finished. The AI model has not been tested on optimized (O2) programs yet.
+**Status:** the experiments are finished.
 
 ## Results
 
@@ -29,12 +29,15 @@ The improved agent never named a wrong cause, but it was unsure more often.
 | Simple rules | O0 | 20 | not attempted | 20 | 20 | 15 |
 | Simple rules | O2 | 20 | not attempted | 16 | 18 | 15 |
 | Claude | O0 | 5 | 5 | 5 | 5 | 5 |
+| Claude | O2 | 5 | 5 | 4 | 4 | 5 |
 
 O0 means no compiler optimization. O2 means the compiler rewrote the code to make it faster.
 
+In two of the five O2 programs, the compiler had turned recursion into a loop. Claude recognized the original recursion in one of them (factorial). In the other (greatest common divisor) it answered "loop", but its explanation said that recursion could not be ruled out.
+
 Claude was tested on fewer cases, so its results cannot be compared directly with the other methods. The logs are artificial and the programs are small, so these results do not show how the methods would perform on real systems.
 
-AI model: Claude (Anthropic), tested December 15-16, 2026.
+AI model: Claude (Anthropic), tested December 15-17, 2026.
 
 ## Run it
 

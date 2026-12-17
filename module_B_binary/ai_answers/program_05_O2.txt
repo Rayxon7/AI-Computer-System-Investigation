@@ -1,0 +1,12 @@
+target starts with a result of 1, then repeatedly multiplies it by n while counting n down to 1. It returns n × (n−1) × … × 2, which is the factorial of n. For any input of 1 or less, it skips the loop and returns 1.
+
+Loop: The compiled code has one, since the jne at 118b jumps back to 1180.
+Recursion: There is no call instruction, so the compiled code never calls itself. One caveat is that optimizing compilers can turn a recursive n * factorial(n - 1) into this same kind of loop, so the assembly can't fully prove how the source was written. In fact, the details lean towards recursion: the base case is tested as n <= 1 and returns 1, and the multiplication runs downward from n. A typical iterative version, for (i = 2; i <= n; i++), would usually count upward with a separate counter.
+Division: There is no idiv or div, and no shift or multiply pattern standing in for one. The only arithmetic is imul and sub.
+
+My best judgment is that the source was the classic recursive factorial, if (n <= 1) return 1; return n * target(n - 1);, which the compiler converted into a loop. An iterative while (n > 1) result *= n--; is also possible.
+
+PURPOSE: factorial
+LOOP: no
+RECURSION: yes
+DIVISION: no

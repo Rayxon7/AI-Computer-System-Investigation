@@ -1,0 +1,11 @@
+target takes an integer array and its length, and sorts the array in place in ascending order. It repeatedly walks through the array comparing each adjacent pair and swapping them when the second is smaller than the first. After each pass the largest remaining value has reached the end, so the next pass stops one element earlier.
+
+Purpose: This is a bubble sort. The pshufd $0xe1 and movq store are the compiler's vectorized form of swapping two neighboring ints.
+Loop: Yes, there are two nested loops. The inner one jumps back to 1200 and the outer one jumps back to 11f8.
+Recursion: No, there is no call instruction, and nothing suggests a recursive call was optimized into a loop. The nested loops match the standard iterative version.
+Division: No, there is no div or idiv, and no multiply-and-shift pattern that would stand in for one. The shl $0x2 instructions only scale indexes by 4, the size of an int.
+
+PURPOSE: bubble_sort
+LOOP: yes
+RECURSION: no
+DIVISION: no

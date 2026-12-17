@@ -1,0 +1,11 @@
+The function target walks through a null-terminated string one byte at a time. For each character it subtracts 'a' and tests the result against the bitmask 0x104111, whose set bits (0, 4, 8, 14, 20) correspond to a, e, i, o and u. It returns how many characters matched, which is the number of lowercase vowels in the string.
+
+Purpose: it counts vowels, as the bitmask shows.
+Loop: yes. The jne 1188 instruction jumps back until the null terminator is reached.
+Recursion: no. The function contains no call instruction.
+Division or remainder: no. There is no div/idiv, and no multiply-and-shift sequence that would suggest an optimized division.
+
+PURPOSE: count_vowels
+LOOP: yes
+RECURSION: no
+DIVISION: no

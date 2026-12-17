@@ -21,3 +21,4 @@ This file is created by `run_all.py`. Do not edit it by hand.
 | simple rules | O0 | 20 | not attempted | 20 | 20 | 15 |
 | simple rules | O2 | 20 | not attempted | 16 | 18 | 15 |
 | AI model | O0 | 5 | 5 | 5 | 5 | 5 |
+| AI model | O2 | 5 | 5 | 4 | 4 | 5 |
